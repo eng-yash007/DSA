@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/eng-yash007/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/eng-yash007/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/eng-yash007/DSA/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/eng-yash007/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/eng-yash007/DSA/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/eng-yash007/DSA/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/eng-yash007/DSA/tree/master/0217-contains-duplicate) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [0073-set-matrix-zeroes](https://github.com/eng-yash007/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/eng-yash007/DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/eng-yash007/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/eng-yash007/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eng-yash007/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eng-yash007/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/eng-yash007/DSA/tree/master/0268-missing-number) |
@@ -344,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/eng-yash007/DSA/tree/master/0169-majority-element) |
 | [0992-subarrays-with-k-different-integers](https://github.com/eng-yash007/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/eng-yash007/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/eng-yash007/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [0056-merge-intervals](https://github.com/eng-yash007/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/eng-yash007/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/eng-yash007/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/eng-yash007/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eng-yash007/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eng-yash007/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/eng-yash007/DSA/tree/master/0268-missing-number) |
@@ -520,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/eng-yash007/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/eng-yash007/DSA/tree/master/0169-majority-element) |
 ## Geometry
 |  |
 | ------- |
@@ -631,4 +636,8 @@ A collection of LeetCode questions to ace the coding interview!!!
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/eng-yash007/DSA/tree/master/0075-sort-colors) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/eng-yash007/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
