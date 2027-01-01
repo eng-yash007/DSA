@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [0088-merge-sorted-array](https://github.com/eng-yash007/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/eng-yash007/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/eng-yash007/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0165-compare-version-numbers](https://github.com/eng-yash007/DSA/tree/master/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/eng-yash007/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/eng-yash007/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/eng-yash007/DSA/tree/master/0344-reverse-string) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [0076-minimum-window-substring](https://github.com/eng-yash007/DSA/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/eng-yash007/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/eng-yash007/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0165-compare-version-numbers](https://github.com/eng-yash007/DSA/tree/master/0165-compare-version-numbers) |
 | [0242-valid-anagram](https://github.com/eng-yash007/DSA/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/eng-yash007/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/eng-yash007/DSA/tree/master/0344-reverse-string) |
