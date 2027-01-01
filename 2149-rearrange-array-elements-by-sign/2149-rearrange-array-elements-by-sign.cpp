@@ -15,6 +15,30 @@ public:
             }
         }
         return arr;
+
+// variety 2 simple code 
+
+//         vector<int> pos, neg;
+
+//   for (int i = 0; i < n; i++) {
+//     if (arr[i] < 0) {
+//       neg.push_back(arr[i]);
+//     } else {
+//       pos.push_back(arr[i]);
+//     }
+//   }
+
+//   int index = 0, i = 0, j = 0;
+//   while (i < pos.size() && j < neg.size()) {
+//     arr[index++] = neg[i++];
+//     arr[index++] = pos[j++];
+//   }
+//   while (i < neg.size()) {
+//     arr[index++] = neg[i++];
+//   }
+//   while(j < pos.size()){
+// 	  arr[index++] = pos[j++];
+//   }
         
     }
 };
