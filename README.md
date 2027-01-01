@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [0041-first-missing-positive](https://github.com/eng-yash007/DSA/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/eng-yash007/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/eng-yash007/DSA/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/eng-yash007/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/eng-yash007/DSA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/eng-yash007/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/eng-yash007/DSA/tree/master/0056-merge-intervals) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [0005-longest-palindromic-substring](https://github.com/eng-yash007/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/eng-yash007/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/eng-yash007/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/eng-yash007/DSA/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/eng-yash007/DSA/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/eng-yash007/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/eng-yash007/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -530,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/eng-yash007/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/eng-yash007/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/eng-yash007/DSA/tree/master/0169-majority-element) |
 ## Geometry
 |  |
