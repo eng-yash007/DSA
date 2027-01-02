@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [1796-second-largest-digit-in-a-string](https://github.com/eng-yash007/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/eng-yash007/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/eng-yash007/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/eng-yash007/DSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2390-removing-stars-from-a-string](https://github.com/eng-yash007/DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/eng-yash007/DSA/tree/master/2409-count-days-spent-together) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/eng-yash007/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 | [1323-maximum-69-number](https://github.com/eng-yash007/DSA/tree/master/1323-maximum-69-number) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/eng-yash007/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/eng-yash007/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/eng-yash007/DSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/eng-yash007/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/eng-yash007/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/eng-yash007/DSA/tree/master/3542-minimum-operations-to-convert-all-elements-to-zero) |
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview!!!
 ## Enumeration
 |  |
 | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/eng-yash007/DSA/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/eng-yash007/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/eng-yash007/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/eng-yash007/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
